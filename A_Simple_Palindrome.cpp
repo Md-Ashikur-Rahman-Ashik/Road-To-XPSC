@@ -19,14 +19,22 @@ int main()
 
         for (int i = 0; i < stringSize; i++)
         {
-            if(count < 5){
+            if (count < 5)
+            {
                 desiredString.push_back(characterVector[count]);
+                count++;
+            }
+
+            if (count >= 5)
+            {
+                count = 0;
             }
         }
-        
-    }
-    
 
+        sort(desiredString.begin(), desiredString.end());
+
+        cout << desiredString << '\n';
+    }
 
     return 0;
 }
